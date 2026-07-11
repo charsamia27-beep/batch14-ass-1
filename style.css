@@ -43,4 +43,60 @@ body{
     border: none;
     font-size: 16px;
     font-weight: 600;
+    cursor: pointer;
+
 }
+.hero{
+    background-image:
+    radial-gradient(
+        circle at center,
+        rgba(0, 0, 0, 0.005) 0%,
+        rgba(0, 0, 0, 0.15) 35%,
+       rgba(0, 0, 0, 0.75) 70%,
+       rgba(0, 0, 0, 0.99) 100%
+     ),
+      url('./assets/banner.jpg');
+    background-size: cover;
+    min-height: 780px;
+    width: 100%;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: translateY(0);
+    
+}
+.hero-content{
+   
+    color: white;
+    max-width: 700px;
+    text-align: center;
+   
+}
+.hero-content h1{
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+.hero-content p{
+    font-size: 22px;
+    line-height: 1.7;
+    margin-bottom: 50px;
+}
+
+.hero-content .register-button a{
+    color: #ffffff;
+    text-decoration: none;
+    
+}
+.register-button a{
+    color: #ffffff;
+    text-decoration: none;
+    padding: 18px 36px;
+    font-size: 18px;
+}
+.hero-button-container{
+    margin-top: 40px;
+}
+
+
+
