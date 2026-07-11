@@ -218,3 +218,49 @@ body{
     color: #ffffff;
     border-color: #2563eb;
 }
+
+
+.footer{
+    background:#0b0f1d;
+    padding:40px 70px 20px;
+    margin-top:80px;
+}
+
+.footer-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.footer-logo img{
+    width:170px;
+}
+
+.footer-social{
+    display:flex;
+    gap:20px;
+}
+
+.footer-social a{
+    color:#ffffff;
+    font-size:22px;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.footer-social a:hover{
+    color:#2563eb;
+}
+
+.footer hr{
+    border:none;
+    height:1px;
+    background:#444;
+    margin:25px 0;
+}
+
+.footer-copy{
+    text-align:center;
+    color:#bdbdbd;
+    font-size:14px;
+}
